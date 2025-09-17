@@ -182,7 +182,7 @@ const onRemove= (ele)=>{
     makeApiCall(Remove_Url,"DELETE",null)
     .then(res=>{
         ele.closest(".col-sm-4").remove()
-        snackbar("Post is Removed Successfully","error")
+        snackbar("Post is Removed Successfully","success")
     })
   }
 });
